@@ -13,6 +13,8 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 
 #####David Lyons' quick intro to three.js: [slides](http://www.davidscottlyons.com/threejs/presentations/frontporch14/index.html), [video](https://www.youtube.com/watch?v=6eLl8yQnxHQ), [site](http://www.davidscottlyons.com/threejs/)
 
+#####[Smashing Magazine's not-terrible three.js hello world](http://www.smashingmagazine.com/2013/09/17/introduction-to-polygonal-modeling-and-three-js/)
+
 ##Individual Concepts
 
 #####[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)

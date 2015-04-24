@@ -15,11 +15,11 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 
 ##Individual Concepts
 
-[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
+#####[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
 
 ##In Depth Project Recaps
 
 These are recaps of completed projects that contain lots of excellent info
 
-[Cube Slam](http://www.inear.se/2013/07/cube-slam-behind-the-three-scene/)
+#####[Cube Slam](http://www.inear.se/2013/07/cube-slam-behind-the-three-scene/)
 

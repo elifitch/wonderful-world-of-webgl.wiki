@@ -12,3 +12,14 @@ The best way to learn how to write three.js code is to pick apart examples. Ther
 #####[Lee Stemkoski's site](http://stemkoski.github.io/Three.js/index.html):
 
 Lee Stemkoski maintains several reasonably well commented (!!) examples on his site in order of escalating complexity.
+
+##Individual Concepts
+
+[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
+
+##In Depth Project Recaps
+
+These are recaps of completed projects that contain lots of excellent info
+
+[Cube Slam](http://www.inear.se/2013/07/cube-slam-behind-the-three-scene/)
+

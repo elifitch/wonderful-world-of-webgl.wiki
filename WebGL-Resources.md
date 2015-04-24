@@ -14,6 +14,7 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 
 #####[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
 #####[Procedural Terrain Generation](http://srchea.com/terrain-generation-the-diamond-square-algorithm-and-three-js)
+#####[Mixing HTML into a WebGL Scene](http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/)
 
 ##In Depth Project Recaps
 

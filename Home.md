@@ -3,7 +3,9 @@ A helpful list of resources to learn all about WebGL, three.js, shaders, et al.
 
 ##General Resources
 #####[Eric Haines' course, Interactive Computer Graphics, on Udacity](https://www.udacity.com/course/interactive-3d-graphics--cs291):
-Eric Haines, a 3d engineer at Autodesk, gives you an intro to 3D graphics programming from square zero. He gives you an indispensable conceptual overview, an intro the mathematics at play, and eases you into three.js all at the same time. Too many introductory resources jump straight into writing three.js code, treating it as just any other javascript library. Three.js is more than that. It's a gateway to a new and unfamiliar realm of development. It's really important to get some familiarity with the concepts of 3D graphics before you jump into creating with three.js.
+Eric Haines, a 3d engineer at Autodesk, gives you an intro to 3D graphics programming from square zero. He gives you an indispensable conceptual overview, an intro the mathematics at play, and eases you into three.js all at the same time. Too many introductory resources jump straight into writing three.js code, treating it as just any other javascript library. Three.js is more than that. It's a gateway to a new and unfamiliar realm of development. It's really important to get some familiarity with the concepts of 3D graphics *before* you jump into creating with three.js.
+
+#####[Smashing Magazine's not-terrible three.js hello world](http://www.smashingmagazine.com/2013/09/17/introduction-to-polygonal-modeling-and-three-js/)
 
 #####[Three.js examples](https://www.threejs.org/examples):
 The best way to learn how to write three.js code is to pick apart examples. Theres a lot of good stuff in here, but it's all un-commented, so you'll have to have a solid base before you dig in. The Udacity course will give you that base.
@@ -12,8 +14,6 @@ The best way to learn how to write three.js code is to pick apart examples. Ther
 Lee Stemkoski maintains several reasonably well commented (!!) examples on his site in order of escalating complexity.
 
 #####David Lyons' quick intro to three.js: [slides](http://www.davidscottlyons.com/threejs/presentations/frontporch14/index.html), [video](https://www.youtube.com/watch?v=6eLl8yQnxHQ), [site](http://www.davidscottlyons.com/threejs/)
-
-#####[Smashing Magazine's not-terrible three.js hello world](http://www.smashingmagazine.com/2013/09/17/introduction-to-polygonal-modeling-and-three-js/)
 
 ##Individual Concepts
 

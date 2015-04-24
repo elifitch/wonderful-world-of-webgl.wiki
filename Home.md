@@ -24,3 +24,5 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 These are recaps of completed projects that contain lots of excellent info
 
 #####[Cube Slam](http://www.inear.se/2013/07/cube-slam-behind-the-three-scene/)
+
+#####[3D Data Visualization](http://blog.universlabs.co.uk/super-slick-3d-data-scope/)

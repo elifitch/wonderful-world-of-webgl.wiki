@@ -1,1 +1,1 @@
-[Linko](#eric-haines-course-interactive-computer-graphics-on-udacity)
+[General Resources](#general-resources)

@@ -19,7 +19,8 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 #####[Procedural Terrain Generation](http://srchea.com/terrain-generation-the-diamond-square-algorithm-and-three-js)
 #####[Mixing HTML into a WebGL Scene](http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/)
 #####[Mixing HTML into a WebGL Scene](http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/)
-#####[Intro to shaders pt 1](http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/)
+#####[HTML5rocks' Intro to shaders](http://www.html5rocks.com/en/tutorials/webgl/shaders/)
+#####[Aerotwist's Intro to shaders pt 1](http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/)
 #####[Make a fireball with perlin noise and vertex shaders](http://www.inear.se/2011/09/set-a-sphere-on-fire-with-three-js/)
 
 

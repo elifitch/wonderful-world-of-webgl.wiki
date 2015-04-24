@@ -26,4 +26,8 @@ These are recaps of completed projects that contain lots of excellent info
 #####[Cube Slam](http://www.inear.se/2013/07/cube-slam-behind-the-three-scene/)
 
 #####[3D Data Visualization](http://blog.universlabs.co.uk/super-slick-3d-data-scope/)
-#####[Creating the Low-Poly Look in WebGL](http://blogs.truthlabs.com/2013/10/02/creating-the-low-poly-look-in-webgl/): Has great stuff on the huge impact impact small postprocessing details can have
+
+#####[Creating the Low-Poly Look in WebGL](http://blogs.truthlabs.com/2013/10/02/creating-the-low-poly-look-in-webgl/):
+Has great stuff on the huge impact impact small postprocessing details can have
+
+#####[Gorgeous Procedural Terrain & Flyover](http://zephyrosanemos.com/)

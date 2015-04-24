@@ -23,6 +23,7 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 #####[Paul Lewis' Intro to shaders pt 2](http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/)
 #####[Make a fireball with perlin noise and vertex shaders](http://www.inear.se/2011/09/set-a-sphere-on-fire-with-three-js/)
 #####[Airtight Interactive's intro to pixel shaders](http://www.airtightinteractive.com/2013/02/intro-to-pixel-shaders-in-three-js/)
+#####[Ian Webster's intro to shaders](http://www.ianww.com/blog/2012/12/16/an-introduction-to-custom-shaders-with-three-dot-js/)
 
 ##In Depth Project Recaps
 

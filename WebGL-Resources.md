@@ -9,6 +9,6 @@ Eric Haines, a 3d engineer at Autodesk, gives you an intro to 3D graphics progra
 
 The best way to learn how to write three.js code is to pick apart examples. Theres a lot of good stuff in here, but it's all un-commented, so you'll have to have a solid base before you dig in. The Udacity course will give you that base.
 
-#####[Lee Stemkoski](http://stemkoski.github.io/Three.js/index.html):
+#####[Lee Stemkoski's site](http://stemkoski.github.io/Three.js/index.html):
 
 Lee Stemkoski maintains several reasonably well commented (!!) examples on his site in order of escalating complexity.

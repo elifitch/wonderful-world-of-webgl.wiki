@@ -18,6 +18,10 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 #####[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
 #####[Procedural Terrain Generation](http://srchea.com/terrain-generation-the-diamond-square-algorithm-and-three-js)
 #####[Mixing HTML into a WebGL Scene](http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/)
+#####[Mixing HTML into a WebGL Scene](http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/)
+#####[Intro to shaders pt 1](http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/)
+#####[Make a fireball with perlin noise and vertex shaders](http://www.inear.se/2011/09/set-a-sphere-on-fire-with-three-js/)
+
 
 ##In Depth Project Recaps
 
@@ -27,7 +31,6 @@ These are recaps of completed projects that contain lots of excellent info
 
 #####[3D Data Visualization](http://blog.universlabs.co.uk/super-slick-3d-data-scope/)
 
-#####[Creating the Low-Poly Look in WebGL](http://blogs.truthlabs.com/2013/10/02/creating-the-low-poly-look-in-webgl/):
-Has great stuff on the huge impact impact small postprocessing details can have
+#####[Creating the Low-Poly Look in WebGL](http://blogs.truthlabs.com/2013/10/02/creating-the-low-poly-look-in-webgl/): Has great stuff on the huge impact impact small postprocessing details can have
 
 #####[Gorgeous Procedural Terrain & Flyover](http://zephyrosanemos.com/)

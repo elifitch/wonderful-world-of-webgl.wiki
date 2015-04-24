@@ -42,3 +42,5 @@ These are recaps of completed projects that contain lots of excellent info
 #####[Making Instructables' amazing galaxy, lots of exceptional learnings in here](http://www.instructables.com/id/Instructables-Universe-in-Threejs/)
 
 #####[Creating a solar system](https://lord.io/blog/2014/kepler/)
+
+#####[Creating "Finding Home", an incredibly striking interactive music video by Active Theory's Michael Anthony](https://medium.com/@michaeltheory/finding-home-d0328ca92d21)

@@ -39,3 +39,5 @@ These are recaps of completed projects that contain lots of excellent info
 #####[Gorgeous Procedural Terrain & Flyover](http://zephyrosanemos.com/)
 
 #####[Making Instructables' amazing galaxy, lots of exceptional learnings in here](http://www.instructables.com/id/Instructables-Universe-in-Threejs/)
+
+#####[Creating a solar system](https://lord.io/blog/2014/kepler/)

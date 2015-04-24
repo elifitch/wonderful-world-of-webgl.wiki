@@ -11,7 +11,7 @@ The best way to learn how to write three.js code is to pick apart examples. Ther
 #####[Lee Stemkoski's site](http://stemkoski.github.io/Three.js/index.html):
 Lee Stemkoski maintains several reasonably well commented (!!) examples on his site in order of escalating complexity.
 
-####David Lyons' quick intro to three.js: [slides](http://www.davidscottlyons.com/threejs/presentations/frontporch14/index.html), [video](https://www.youtube.com/watch?v=6eLl8yQnxHQ), [site](http://www.davidscottlyons.com/threejs/)
+#####David Lyons' quick intro to three.js: [slides](http://www.davidscottlyons.com/threejs/presentations/frontporch14/index.html), [video](https://www.youtube.com/watch?v=6eLl8yQnxHQ), [site](http://www.davidscottlyons.com/threejs/)
 
 ##Individual Concepts
 

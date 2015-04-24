@@ -26,6 +26,7 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 #####[Ian Webster's intro to shaders](http://www.ianww.com/blog/2012/12/16/an-introduction-to-custom-shaders-with-three-dot-js/)
 #####[Optimizing three.js performance](http://www.ianww.com/blog/2012/11/04/optimizing-three-dot-js-performance-simulating-tens-of-thousands-of-independent-moving-objects/)
 #####[How to make 3D objects clickable](http://soledadpenades.com/articles/three-js-tutorials/object-picking/)
+#####[How to create an environment map](http://aerotwist.com/tutorials/create-your-own-environment-maps/)
 
 ##In Depth Project Recaps
 

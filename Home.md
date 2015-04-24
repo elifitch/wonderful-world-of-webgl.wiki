@@ -24,6 +24,7 @@ Lee Stemkoski maintains several reasonably well commented (!!) examples on his s
 #####[Make a fireball with perlin noise and vertex shaders](http://www.inear.se/2011/09/set-a-sphere-on-fire-with-three-js/)
 #####[Airtight Interactive's intro to pixel shaders](http://www.airtightinteractive.com/2013/02/intro-to-pixel-shaders-in-three-js/)
 #####[Ian Webster's intro to shaders](http://www.ianww.com/blog/2012/12/16/an-introduction-to-custom-shaders-with-three-dot-js/)
+#####[Optimizing three.js performance](http://www.ianww.com/blog/2012/11/04/optimizing-three-dot-js-performance-simulating-tens-of-thousands-of-independent-moving-objects/)
 
 ##In Depth Project Recaps
 

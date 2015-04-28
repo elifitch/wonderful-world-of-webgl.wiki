@@ -47,3 +47,5 @@ These are recaps of completed projects that contain lots of excellent info
 #####[Creating a solar system](https://lord.io/blog/2014/kepler/)
 
 #####[Creating "Finding Home", an incredibly striking interactive music video by Active Theory's Michael Anthony](https://medium.com/@michaeltheory/finding-home-d0328ca92d21)
+
+#####[Creating Cruciform, lots of info on environment mapping and beautiful reflections](http://www.clicktorelease.com/blog/making-of-cruciform)

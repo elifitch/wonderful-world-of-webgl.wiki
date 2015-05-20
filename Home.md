@@ -52,3 +52,5 @@ These are recaps of completed projects that contain lots of excellent info
 #####[Creating "Finding Home", an incredibly striking interactive music video by Active Theory's Michael Anthony](https://medium.com/@michaeltheory/finding-home-d0328ca92d21)
 
 #####[Creating Cruciform, lots of info on environment mapping and beautiful reflections](http://www.clicktorelease.com/blog/making-of-cruciform)
+
+#####[Creating Inpirit, lessons learned in character animation, VR and more](http://www.unboring.net/cases/inspirit.html)

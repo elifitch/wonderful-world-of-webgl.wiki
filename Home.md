@@ -1,5 +1,5 @@
 #WebGL & Three.js Resources
-A helpful list of resources to learn all about WebGL, three.js, shaders, et al.
+A helpful list of resources to learn about WebGL, three.js, shaders, et al.
 
 ##General Resources
 #####[Eric Haines' course, Interactive Computer Graphics, on Udacity](https://www.udacity.com/course/interactive-3d-graphics--cs291):

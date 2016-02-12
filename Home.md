@@ -18,6 +18,8 @@ Einar Öberg's posts are a great resource for many different topics, especially 
 
 #####David Lyons' quick intro to three.js: [slides](http://www.davidscottlyons.com/threejs/presentations/frontporch14/index.html), [video](https://www.youtube.com/watch?v=6eLl8yQnxHQ), [site](http://www.davidscottlyons.com/threejs/)
 
+#####[Rachel Smith's excellent intro to WebGL](http://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene)
+
 ##Individual Concepts
 
 #####[Smooth Mouse Rotation](http://benchung.com/smooth-mouse-rotation-three-js/)
